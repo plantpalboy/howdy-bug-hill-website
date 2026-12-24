@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.svg" width="100%" alt="howdy bug hill: a little pixel game, growing quietly"></p>
+<p align="center"><img src="docs/banner.gif" width="100%" alt="howdy, bug hill: a little pixel game, growing quietly. a typed dog in a cowboy hat on a hill made of words, with bugs climbing over it and a happy leaf next to it"></p>
 
 # Howdy, Bug Hill
 
